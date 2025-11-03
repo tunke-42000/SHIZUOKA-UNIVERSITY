@@ -1383,7 +1383,8 @@ export default function ShizudaiCareerMap() {
       </p>
 
       {/* 学科ボタン */}
-      <div className="relative z-10 flex justify-center gap-3 mb-6 flex-wrap">
+      <div className="relative z-10 flex justify-start sm:justify-center gap-2 sm:gap-3 mb-6 overflow-x-auto whitespace-nowrap px-2 no-scrollbar">
+
         {departments.map((dept) => (
           <motion.button
             key={dept}
@@ -1464,7 +1465,8 @@ export default function ShizudaiCareerMap() {
       </motion.div>
 
       {/* カード：グリッドレイアウト */}
-      <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 px-8 pb-24 max-w-[1400px] mx-auto">
+      <div className="relative z-10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 px-4 sm:px-8 pb-24 max-w-[1200px] mx-auto">
+
         {data.map((c, i) => (
           <motion.div
             key={c.name}
